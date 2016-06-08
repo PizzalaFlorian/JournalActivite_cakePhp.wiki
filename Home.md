@@ -1,4 +1,5 @@
 Pour mimifier le css et le javascript: 
+exécuter npm install uglify-js si erreur
 
 wiki du plugin:
 
