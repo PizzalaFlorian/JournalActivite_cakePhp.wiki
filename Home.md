@@ -1,5 +1,8 @@
 Pour mimifier le css et le javascript: 
 
+wiki du plugin:
+
+https://github.com/markstory/asset_compress/wiki
 dans config/asset_compress.ini
 
 [General]
